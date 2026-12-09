@@ -1,4 +1,4 @@
-FROM python:3.10-bookworm
+FROM python:3.15.3-bookworm
 
 WORKDIR /app
 COPY . /app
